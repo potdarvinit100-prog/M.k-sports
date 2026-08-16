@@ -1,0 +1,10 @@
+{
+  "name": "mk-pro-sports",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website for M.K. Pro Sports, a sporting goods store in Pashan, Pune.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
